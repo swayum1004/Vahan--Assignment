@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e80-8d11-72d3-aeb8-99a4075504f0",
+    "sha256": "432537e70980af301a372afa9e12f6f264d121b91e110d635c40e166e5ea4ff5",
+    "created": "2026-05-25T09:39:03.780Z",
+    "duration": 3.6223125,
+    "channels": 1,
+    "models": [
+      "32ca38b8-e892-4018-9751-7036e781279c"
+    ],
+    "model_info": {
+      "32ca38b8-e892-4018-9751-7036e781279c": {
+        "name": "general-nova-3",
+        "version": "2025-09-22.29504",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "तुम लोग बनाशंकरी कितने बजे जाओगे?",
+            "confidence": 0.99609375,
+            "words": [
+              {
+                "word": "तुम",
+                "start": 0.56,
+                "end": 0.88,
+                "confidence": 0.9921875,
+                "punctuated_word": "तुम"
+              },
+              {
+                "word": "लोग",
+                "start": 0.88,
+                "end": 1.12,
+                "confidence": 0.99609375,
+                "punctuated_word": "लोग"
+              },
+              {
+                "word": "बनाशंकरी",
+                "start": 1.12,
+                "end": 1.8399999,
+                "confidence": 0.7478841,
+                "punctuated_word": "बनाशंकरी"
+              },
+              {
+                "word": "कितने",
+                "start": 1.8399999,
+                "end": 2.08,
+                "confidence": 0.99609375,
+                "punctuated_word": "कितने"
+              },
+              {
+                "word": "बजे",
+                "start": 2.08,
+                "end": 2.3999999,
+                "confidence": 1,
+                "punctuated_word": "बजे"
+              },
+              {
+                "word": "जाओगे",
+                "start": 2.3999999,
+                "end": 5.2799997,
+                "confidence": 0.9699707,
+                "punctuated_word": "जाओगे?"
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nतुम लोग बनाशंकरी कितने बजे जाओगे?",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "तुम लोग बनाशंकरी कितने बजे जाओगे?",
+                      "start": 0.56,
+                      "end": 5.2799997
+                    }
+                  ],
+                  "num_words": 6,
+                  "start": 0.56,
+                  "end": 5.2799997
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

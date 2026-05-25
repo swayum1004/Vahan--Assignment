@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e84-957c-7b50-ac53-ea7b2a30c9b0",
+    "sha256": "0ac9162bee3ed0afec22809321768b4fca46e4a5d116c800e9e716ea2e2de22c",
+    "created": "2026-05-25T09:43:28.387Z",
+    "duration": 4.3653126,
+    "channels": 1,
+    "models": [
+      "32ca38b8-e892-4018-9751-7036e781279c"
+    ],
+    "model_info": {
+      "32ca38b8-e892-4018-9751-7036e781279c": {
+        "name": "general-nova-3",
+        "version": "2025-09-22.29504",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "मेरा office HSR लेआउट में sector चार में",
+            "confidence": 0.99609375,
+            "words": [
+              {
+                "word": "मेरा",
+                "start": 1.12,
+                "end": 1.52,
+                "confidence": 0.99609375,
+                "punctuated_word": "मेरा"
+              },
+              {
+                "word": "office",
+                "start": 1.52,
+                "end": 1.8399999,
+                "confidence": 1,
+                "punctuated_word": "office"
+              },
+              {
+                "word": "hsr",
+                "start": 1.8399999,
+                "end": 2.48,
+                "confidence": 0.86572266,
+                "punctuated_word": "HSR"
+              },
+              {
+                "word": "लेआउट",
+                "start": 2.48,
+                "end": 2.8799999,
+                "confidence": 0.94799805,
+                "punctuated_word": "लेआउट"
+              },
+              {
+                "word": "में",
+                "start": 2.8799999,
+                "end": 3.12,
+                "confidence": 0.99902344,
+                "punctuated_word": "में"
+              },
+              {
+                "word": "sector",
+                "start": 3.12,
+                "end": 3.4399998,
+                "confidence": 0.9892578,
+                "punctuated_word": "sector"
+              },
+              {
+                "word": "चार",
+                "start": 3.4399998,
+                "end": 3.76,
+                "confidence": 0.86279297,
+                "punctuated_word": "चार"
+              },
+              {
+                "word": "में",
+                "start": 3.76,
+                "end": 5.2799997,
+                "confidence": 0.9980469,
+                "punctuated_word": "में"
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nमेरा office HSR लेआउट में sector चार में",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "मेरा office HSR लेआउट में sector चार में",
+                      "start": 1.12,
+                      "end": 5.2799997
+                    }
+                  ],
+                  "num_words": 8,
+                  "start": 1.12,
+                  "end": 5.2799997
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+openai-whisper
+pandas
+torch
+ffmpeg-python
+deepgram-sdk

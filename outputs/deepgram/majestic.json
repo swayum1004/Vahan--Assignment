@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e8c-3363-7243-818b-5c7086be7749",
+    "sha256": "9e87eb7c22ee2f89b031d0371a73f0e06f6619639a261aa01bfe20fb5aef712a",
+    "created": "2026-05-25T09:51:48.023Z",
+    "duration": 3.8776875,
+    "channels": 1,
+    "models": [
+      "32ca38b8-e892-4018-9751-7036e781279c"
+    ],
+    "model_info": {
+      "32ca38b8-e892-4018-9751-7036e781279c": {
+        "name": "general-nova-3",
+        "version": "2025-09-22.29504",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "मेरी बस Majestic bus stand से चलेगी.",
+            "confidence": 0.97802734,
+            "words": [
+              {
+                "word": "मेरी",
+                "start": 0.71999997,
+                "end": 1.04,
+                "confidence": 0.99902344,
+                "punctuated_word": "मेरी"
+              },
+              {
+                "word": "बस",
+                "start": 1.04,
+                "end": 1.28,
+                "confidence": 0.55615234,
+                "punctuated_word": "बस"
+              },
+              {
+                "word": "majestic",
+                "start": 1.28,
+                "end": 1.8399999,
+                "confidence": 0.680542,
+                "punctuated_word": "Majestic"
+              },
+              {
+                "word": "bus",
+                "start": 1.8399999,
+                "end": 2.08,
+                "confidence": 0.9453125,
+                "punctuated_word": "bus"
+              },
+              {
+                "word": "stand",
+                "start": 2.08,
+                "end": 2.32,
+                "confidence": 1,
+                "punctuated_word": "stand"
+              },
+              {
+                "word": "से",
+                "start": 2.32,
+                "end": 2.48,
+                "confidence": 0.98535156,
+                "punctuated_word": "से"
+              },
+              {
+                "word": "चलेगी",
+                "start": 2.48,
+                "end": 3.36,
+                "confidence": 0.97802734,
+                "punctuated_word": "चलेगी."
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nमेरी बस Majestic bus stand से चलेगी.",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "मेरी बस Majestic bus stand से चलेगी.",
+                      "start": 0.71999997,
+                      "end": 3.36
+                    }
+                  ],
+                  "num_words": 7,
+                  "start": 0.71999997,
+                  "end": 3.36
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

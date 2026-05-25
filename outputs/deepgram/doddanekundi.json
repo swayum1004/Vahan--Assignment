@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e82-38d6-7be0-bd27-b1d90564a7f5",
+    "sha256": "b2b9a70474ceba7f74bad833b008b3a9940664e167b26aa93c36b28c329ad441",
+    "created": "2026-05-25T09:40:53.546Z",
+    "duration": 9.9,
+    "channels": 1,
+    "models": [
+      "2187e11a-3532-4498-b076-81fa530bdd49"
+    ],
+    "model_info": {
+      "2187e11a-3532-4498-b076-81fa530bdd49": {
+        "name": "general-nova-3",
+        "version": "2025-07-31.0",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Norena Kundi is a upcoming elevated metro station of the North South Corridor of Blue Line in Nama metro in Bangalore.",
+            "confidence": 0.91226804,
+            "words": [
+              {
+                "word": "norena",
+                "start": 1.36,
+                "end": 2,
+                "confidence": 0.35538888,
+                "punctuated_word": "Norena"
+              },
+              {
+                "word": "kundi",
+                "start": 2,
+                "end": 2.3999999,
+                "confidence": 0.5066256,
+                "punctuated_word": "Kundi"
+              },
+              {
+                "word": "is",
+                "start": 2.3999999,
+                "end": 2.6399999,
+                "confidence": 0.9903204,
+                "punctuated_word": "is"
+              },
+              {
+                "word": "a",
+                "start": 2.6399999,
+                "end": 2.8799999,
+                "confidence": 0.61914283,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "upcoming",
+                "start": 2.8799999,
+                "end": 3.4399998,
+                "confidence": 0.9912218,
+                "punctuated_word": "upcoming"
+              },
+              {
+                "word": "elevated",
+                "start": 3.4399998,
+                "end": 3.9199998,
+                "confidence": 0.9922111,
+                "punctuated_word": "elevated"
+              },
+              {
+                "word": "metro",
+                "start": 3.9199998,
+                "end": 4.3199997,
+                "confidence": 0.88117105,
+                "punctuated_word": "metro"
+              },
+              {
+                "word": "station",
+                "start": 4.3199997,
+                "end": 4.72,
+                "confidence": 0.96603894,
+                "punctuated_word": "station"
+              },
+              {
+                "word": "of",
+                "start": 4.72,
+                "end": 5.04,
+                "confidence": 0.51494485,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "the",
+                "start": 5.04,
+                "end": 5.52,
+                "confidence": 0.9526145,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "north",
+                "start": 5.52,
+                "end": 5.8399997,
+                "confidence": 0.87224394,
+                "punctuated_word": "North"
+              },
+              {
+                "word": "south",
+                "start": 5.8399997,
+                "end": 6.24,
+                "confidence": 0.9919077,
+                "punctuated_word": "South"
+              },
+              {
+                "word": "corridor",
+                "start": 6.24,
+                "end": 6.64,
+                "confidence": 0.99451387,
+                "punctuated_word": "Corridor"
+              },
+              {
+                "word": "of",
+                "start": 6.64,
+                "end": 6.96,
+                "confidence": 0.9964889,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "blue",
+                "start": 6.96,
+                "end": 7.2799997,
+                "confidence": 0.72252136,
+                "punctuated_word": "Blue"
+              },
+              {
+                "word": "line",
+                "start": 7.2799997,
+                "end": 7.68,
+                "confidence": 0.9455055,
+                "punctuated_word": "Line"
+              },
+              {
+                "word": "in",
+                "start": 7.68,
+                "end": 8,
+                "confidence": 0.8835568,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "nama",
+                "start": 8,
+                "end": 8.4,
+                "confidence": 0.7005273,
+                "punctuated_word": "Nama"
+              },
+              {
+                "word": "metro",
+                "start": 8.4,
+                "end": 8.8,
+                "confidence": 0.5000602,
+                "punctuated_word": "metro"
+              },
+              {
+                "word": "in",
+                "start": 8.8,
+                "end": 9.12,
+                "confidence": 0.9695123,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "bangalore",
+                "start": 9.12,
+                "end": 9.599999,
+                "confidence": 0.91226804,
+                "punctuated_word": "Bangalore."
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nNorena Kundi is a upcoming elevated metro station of the North South Corridor of Blue Line in Nama metro in Bangalore.",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "Norena Kundi is a upcoming elevated metro station of the North South Corridor of Blue Line in Nama metro in Bangalore.",
+                      "start": 1.36,
+                      "end": 9.599999
+                    }
+                  ],
+                  "num_words": 21,
+                  "start": 1.36,
+                  "end": 9.599999
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

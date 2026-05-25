@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e8b-89b8-7012-8754-5cf2e9013b82",
+    "sha256": "25acb1804be46e4fddaa789486f72d5a16dac5a01c764923e25c5b96dc219671",
+    "created": "2026-05-25T09:51:04.030Z",
+    "duration": 9.8,
+    "channels": 1,
+    "models": [
+      "2187e11a-3532-4498-b076-81fa530bdd49"
+    ],
+    "model_info": {
+      "2187e11a-3532-4498-b076-81fa530bdd49": {
+        "name": "general-nova-3",
+        "version": "2025-07-31.0",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Kora Mangala feels like the kind of place where every second building has a cafe or a start up office.",
+            "confidence": 0.99902344,
+            "words": [
+              {
+                "word": "kora",
+                "start": 0.56,
+                "end": 1.04,
+                "confidence": 0.75439453,
+                "punctuated_word": "Kora"
+              },
+              {
+                "word": "mangala",
+                "start": 1.04,
+                "end": 1.4399999,
+                "confidence": 0.80110675,
+                "punctuated_word": "Mangala"
+              },
+              {
+                "word": "feels",
+                "start": 1.4399999,
+                "end": 2,
+                "confidence": 0.9980469,
+                "punctuated_word": "feels"
+              },
+              {
+                "word": "like",
+                "start": 2,
+                "end": 2.24,
+                "confidence": 0.99902344,
+                "punctuated_word": "like"
+              },
+              {
+                "word": "the",
+                "start": 2.24,
+                "end": 2.3999999,
+                "confidence": 0.9941406,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "kind",
+                "start": 2.3999999,
+                "end": 2.72,
+                "confidence": 1,
+                "punctuated_word": "kind"
+              },
+              {
+                "word": "of",
+                "start": 2.72,
+                "end": 2.8799999,
+                "confidence": 0.99902344,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "place",
+                "start": 2.8799999,
+                "end": 3.52,
+                "confidence": 1,
+                "punctuated_word": "place"
+              },
+              {
+                "word": "where",
+                "start": 3.52,
+                "end": 3.9199998,
+                "confidence": 0.9970703,
+                "punctuated_word": "where"
+              },
+              {
+                "word": "every",
+                "start": 3.9199998,
+                "end": 4.24,
+                "confidence": 1,
+                "punctuated_word": "every"
+              },
+              {
+                "word": "second",
+                "start": 4.24,
+                "end": 4.64,
+                "confidence": 1,
+                "punctuated_word": "second"
+              },
+              {
+                "word": "building",
+                "start": 4.64,
+                "end": 5.44,
+                "confidence": 1,
+                "punctuated_word": "building"
+              },
+              {
+                "word": "has",
+                "start": 5.44,
+                "end": 5.7599998,
+                "confidence": 1,
+                "punctuated_word": "has"
+              },
+              {
+                "word": "a",
+                "start": 5.7599998,
+                "end": 6,
+                "confidence": 1,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "cafe",
+                "start": 6,
+                "end": 6.56,
+                "confidence": 0.9980469,
+                "punctuated_word": "cafe"
+              },
+              {
+                "word": "or",
+                "start": 6.56,
+                "end": 6.96,
+                "confidence": 0.99902344,
+                "punctuated_word": "or"
+              },
+              {
+                "word": "a",
+                "start": 6.96,
+                "end": 7.2,
+                "confidence": 0.99902344,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "start",
+                "start": 7.2,
+                "end": 7.44,
+                "confidence": 0.72265625,
+                "punctuated_word": "start"
+              },
+              {
+                "word": "up",
+                "start": 7.44,
+                "end": 7.6,
+                "confidence": 1,
+                "punctuated_word": "up"
+              },
+              {
+                "word": "office",
+                "start": 7.6,
+                "end": 8.08,
+                "confidence": 0.9995117,
+                "punctuated_word": "office."
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nKora Mangala feels like the kind of place where every second building has a cafe or a start up office.",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "Kora Mangala feels like the kind of place where every second building has a cafe or a start up office.",
+                      "start": 0.56,
+                      "end": 8.08
+                    }
+                  ],
+                  "num_words": 20,
+                  "start": 0.56,
+                  "end": 8.08
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

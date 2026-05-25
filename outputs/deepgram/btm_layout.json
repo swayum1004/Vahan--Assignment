@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e81-24d5-79b1-ac11-f9b964e4e08e",
+    "sha256": "2b2d2ea14f7a2622278e28fa09e93f92da2e832fffb2d6aac21a7e029000fc7c",
+    "created": "2026-05-25T09:39:42.807Z",
+    "duration": 5.387,
+    "channels": 1,
+    "models": [
+      "32ca38b8-e892-4018-9751-7036e781279c"
+    ],
+    "model_info": {
+      "32ca38b8-e892-4018-9751-7036e781279c": {
+        "name": "general-nova-3",
+        "version": "2025-09-22.29504",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "बायज बीटीएम लेआउट चालना है ठीक से फटाफट तैयार हो लियो",
+            "confidence": 0.8310547,
+            "words": [
+              {
+                "word": "बायज",
+                "start": 0.79999995,
+                "end": 1.36,
+                "confidence": 0.75130206,
+                "punctuated_word": "बायज"
+              },
+              {
+                "word": "बीटीएम",
+                "start": 1.36,
+                "end": 2.24,
+                "confidence": 0.4777832,
+                "punctuated_word": "बीटीएम"
+              },
+              {
+                "word": "लेआउट",
+                "start": 2.24,
+                "end": 2.6399999,
+                "confidence": 0.9584961,
+                "punctuated_word": "लेआउट"
+              },
+              {
+                "word": "चालना",
+                "start": 2.6399999,
+                "end": 3.12,
+                "confidence": 0.8063965,
+                "punctuated_word": "चालना"
+              },
+              {
+                "word": "है",
+                "start": 3.12,
+                "end": 3.36,
+                "confidence": 0.79541016,
+                "punctuated_word": "है"
+              },
+              {
+                "word": "ठीक",
+                "start": 3.36,
+                "end": 3.6,
+                "confidence": 0.9277344,
+                "punctuated_word": "ठीक"
+              },
+              {
+                "word": "से",
+                "start": 3.6,
+                "end": 3.84,
+                "confidence": 0.8310547,
+                "punctuated_word": "से"
+              },
+              {
+                "word": "फटाफट",
+                "start": 3.84,
+                "end": 4.24,
+                "confidence": 0.984375,
+                "punctuated_word": "फटाफट"
+              },
+              {
+                "word": "तैयार",
+                "start": 4.24,
+                "end": 4.72,
+                "confidence": 0.9980469,
+                "punctuated_word": "तैयार"
+              },
+              {
+                "word": "हो",
+                "start": 4.72,
+                "end": 4.96,
+                "confidence": 0.98291016,
+                "punctuated_word": "हो"
+              },
+              {
+                "word": "लियो",
+                "start": 4.96,
+                "end": 6.48,
+                "confidence": 0.8125,
+                "punctuated_word": "लियो"
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nबायज बीटीएम लेआउट चालना है ठीक से फटाफट तैयार हो लियो",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "बायज बीटीएम लेआउट चालना है ठीक से फटाफट तैयार हो लियो",
+                      "start": 0.79999995,
+                      "end": 6.48
+                    }
+                  ],
+                  "num_words": 11,
+                  "start": 0.79999995,
+                  "end": 6.48
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

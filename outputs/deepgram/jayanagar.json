@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019e5e85-49fe-7661-8f02-ca574ba13306",
+    "sha256": "9df2d00b8454748e9c49de02cd2a79927d04f6db190682871d4db7dc9d2ce744",
+    "created": "2026-05-25T09:44:14.468Z",
+    "duration": 11.784,
+    "channels": 1,
+    "models": [
+      "2187e11a-3532-4498-b076-81fa530bdd49"
+    ],
+    "model_info": {
+      "2187e11a-3532-4498-b076-81fa530bdd49": {
+        "name": "general-nova-3",
+        "version": "2025-07-31.0",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Jainagar, a residential hub, is dedicated to lord Hanuman and has the uniqueness of being laced with single storied houses.",
+            "confidence": 0.99902344,
+            "words": [
+              {
+                "word": "jainagar",
+                "start": 0.56,
+                "end": 1.4399999,
+                "confidence": 0.8348633,
+                "punctuated_word": "Jainagar,"
+              },
+              {
+                "word": "a",
+                "start": 1.4399999,
+                "end": 1.5999999,
+                "confidence": 0.98828125,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "residential",
+                "start": 1.5999999,
+                "end": 2.32,
+                "confidence": 0.99902344,
+                "punctuated_word": "residential"
+              },
+              {
+                "word": "hub",
+                "start": 2.32,
+                "end": 3.04,
+                "confidence": 0.953125,
+                "punctuated_word": "hub,"
+              },
+              {
+                "word": "is",
+                "start": 3.1999998,
+                "end": 3.36,
+                "confidence": 1,
+                "punctuated_word": "is"
+              },
+              {
+                "word": "dedicated",
+                "start": 3.36,
+                "end": 3.9199998,
+                "confidence": 1,
+                "punctuated_word": "dedicated"
+              },
+              {
+                "word": "to",
+                "start": 3.9199998,
+                "end": 4.24,
+                "confidence": 0.99902344,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "lord",
+                "start": 4.24,
+                "end": 4.56,
+                "confidence": 0.5151367,
+                "punctuated_word": "lord"
+              },
+              {
+                "word": "hanuman",
+                "start": 4.56,
+                "end": 5.2799997,
+                "confidence": 0.98535156,
+                "punctuated_word": "Hanuman"
+              },
+              {
+                "word": "and",
+                "start": 5.2799997,
+                "end": 5.92,
+                "confidence": 0.9394531,
+                "punctuated_word": "and"
+              },
+              {
+                "word": "has",
+                "start": 5.92,
+                "end": 6.16,
+                "confidence": 1,
+                "punctuated_word": "has"
+              },
+              {
+                "word": "the",
+                "start": 6.16,
+                "end": 6.3999996,
+                "confidence": 0.99902344,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "uniqueness",
+                "start": 6.3999996,
+                "end": 7.2799997,
+                "confidence": 1,
+                "punctuated_word": "uniqueness"
+              },
+              {
+                "word": "of",
+                "start": 7.2799997,
+                "end": 7.6,
+                "confidence": 1,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "being",
+                "start": 7.6,
+                "end": 8,
+                "confidence": 1,
+                "punctuated_word": "being"
+              },
+              {
+                "word": "laced",
+                "start": 8,
+                "end": 8.639999,
+                "confidence": 0.98291016,
+                "punctuated_word": "laced"
+              },
+              {
+                "word": "with",
+                "start": 8.639999,
+                "end": 9.04,
+                "confidence": 0.99902344,
+                "punctuated_word": "with"
+              },
+              {
+                "word": "single",
+                "start": 9.04,
+                "end": 9.5199995,
+                "confidence": 0.9980469,
+                "punctuated_word": "single"
+              },
+              {
+                "word": "storied",
+                "start": 9.5199995,
+                "end": 10,
+                "confidence": 0.9375,
+                "punctuated_word": "storied"
+              },
+              {
+                "word": "houses",
+                "start": 10,
+                "end": 10.639999,
+                "confidence": 0.96875,
+                "punctuated_word": "houses."
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nJainagar, a residential hub, is dedicated to lord Hanuman and has the uniqueness of being laced with single storied houses.",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "Jainagar, a residential hub, is dedicated to lord Hanuman and has the uniqueness of being laced with single storied houses.",
+                      "start": 0.56,
+                      "end": 10.639999
+                    }
+                  ],
+                  "num_words": 20,
+                  "start": 0.56,
+                  "end": 10.639999
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
